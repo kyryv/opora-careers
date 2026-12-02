@@ -5,7 +5,7 @@ const mobile = window.matchMedia('(max-width: 767.98px)');
 const menu = document.querySelector('[data-menu]');
 document.querySelector('[data-menu-open]').addEventListener('click', () => menu.showModal());
 document.querySelector('[data-menu-close]').addEventListener('click', () => menu.close());
-window.matchMedia('(min-width: 1200px)').addEventListener('change', (e) => e.matches && menu.close());
+window.matchMedia('(min-width: 1280px)').addEventListener('change', (e) => e.matches && menu.close());
 
 // Language switcher: close on outside click or Escape
 const switchers = document.querySelectorAll('.lang');
