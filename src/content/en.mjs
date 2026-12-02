@@ -78,8 +78,7 @@ export default {
     reviewsHeading: 'What *my clients* say',
     reviewsLink: 'All reviews',
     aboutHeading: 'About *me*',
-    about: 'I am Bc. Diana Harnyk. I work with each client personally.',
-    aboutBackground: '', // TODO: background – one or two sentences
+    about: 'I am Bc. Diana Harnyk, a career consultant and HR specialist. I help professionals find their next role without the exhaustion of a long job search. I take over the heavy work – from market research and your resume to the first contact with recruiters – so you can prepare for interviews and build your skills. I work with each client personally.',
     aboutLink: 'More about me',
     faqHeading: 'Questions',
     faq: [faq.cost, faq.guarantee, faq.tryFirst, faq.start],
@@ -128,8 +127,6 @@ export default {
       ['Steps 2–3', 'Resume and job matching', 'Depends on your case.'],
       ['Step 4', 'Applications and HR contact', 'Depends on your case.'],
     ],
-    limitsHeading: 'What I do not do',
-    limits: ['I do not promise a job.'],
     cta: 'Questions about your case? *Write to me.*',
   },
 
@@ -158,11 +155,25 @@ export default {
 
   about: {
     title: 'About – Diana Harnyk',
-    description: 'Bc. Diana Harnyk, job-search consultant in Czechia. I work in Czech, English and Ukrainian.',
+    description: 'Bc. Diana Harnyk, career consultant and HR specialist in Czechia. I work in Czech, English and Ukrainian.',
+    role: 'Career consultant and HR specialist.',
+    lead: 'Resume and LinkedIn optimization, interview preparation. I turn job-search chaos into a clear strategy.',
     storyHeading: 'My *story*',
-    // TODO: four paragraphs – education, HR or recruiting experience, languages,
-    // why Diana works with job seekers
-    story: [],
+    // TODO: education and work experience, from Diana's LinkedIn profile
+    story: [
+      'I am a career consultant and HR specialist. I help professionals find their next role without the exhaustion of a long job search.',
+      'Before I started working under my own name, I co-founded a career consulting project. We took over the heavy part of the job search for our clients: market research, resume screening and the first contact with recruiters.',
+      'I kept that approach. The difference is that you now work directly with me. I take care of the search, so you can focus on interviews and on your own development.',
+    ],
+    helpHeading: 'How I *help*',
+    help: [
+      ['Your search, managed', 'I look for roles, send applications and handle the first contact with HR. You save time, energy and nerves.'],
+      ['A stronger profile', 'I adapt your resume, cover letter and LinkedIn profile for ATS filters and for the recruiter who reads them.'],
+      ['Roles that fit', 'I choose open positions by your skills and by what the job market needs now.'],
+      ['Interview preparation', 'We prepare for the selection process together, with mock interviews and clear feedback.'],
+      ['Advice on your next skills', 'I suggest what to develop, based on real reactions from HR.'],
+      ['Knowledge of the market', 'I follow HR trends and changes in the job market.'],
+    ],
     principlesHeading: 'My *principles*',
     principles: [
       'Before your resume, I read the market.',
@@ -172,7 +183,7 @@ export default {
     factsHeading: 'Facts',
     facts: [
       ['Name', site.fullName],
-      ['Work', 'Job-search consultant'],
+      ['Work', 'Career consultant and HR specialist'],
       ['IČO', site.ico],
       ['Address', site.address],
       ['Languages', 'Czech, English, Ukrainian'],

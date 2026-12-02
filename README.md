@@ -17,8 +17,7 @@ Fields marked `TODO` are still missing. While a field is empty, the site leaves 
 | Missing content | Field |
 | --- | --- |
 | Client reviews (with each client's consent) | `reviews` in `site.mjs` |
-| Short background on the home page | `home.aboutBackground` |
-| My story | `about.story` |
+| Education and work experience in My story | `about.story` |
 | Approval process in step 4 | `whatIDo.steps[3].give` |
 | When you pay | `pricing.whenYouPay` |
 | Registration, terms of service, consumer dispute body | `legal.rows` |

@@ -75,8 +75,7 @@ export default {
     reviewsHeading: 'Co říkají *moji klienti*',
     reviewsLink: 'Všechny recenze',
     aboutHeading: 'O *mně*',
-    about: 'Jsem Bc. Diana Harnyk. S každým klientem pracuji osobně.',
-    aboutBackground: '', // TODO: background – one or two sentences
+    about: 'Jsem Bc. Diana Harnyk, kariérní konzultantka a HR specialistka. Pomáhám lidem najít další práci bez vyčerpání z dlouhého hledání. Převezmu to nejnáročnější – od průzkumu trhu a životopisu až po první kontakt s náboráři – abyste se mohli připravovat na pohovory a rozvíjet své dovednosti. S každým klientem pracuji osobně.',
     aboutLink: 'Více o mně',
     faqHeading: 'Dotazy',
     faq: [faq.cost, faq.guarantee, faq.tryFirst, faq.start],
@@ -125,8 +124,6 @@ export default {
       ['Kroky 2–3', 'Životopis a výběr pozic', 'Záleží na vaší situaci.'],
       ['Krok 4', 'Žádosti a kontakt s HR', 'Záleží na vaší situaci.'],
     ],
-    limitsHeading: 'Co nedělám',
-    limits: ['Neslibuji práci.'],
     cta: 'Máte dotaz ke své situaci? *Napište mi.*',
   },
 
@@ -155,11 +152,25 @@ export default {
 
   about: {
     title: 'O mně – Diana Harnyk',
-    description: 'Bc. Diana Harnyk, konzultantka pro hledání práce v Česku. Pracuji v češtině, angličtině a ukrajinštině.',
+    description: 'Bc. Diana Harnyk, kariérní konzultantka a HR specialistka v Česku. Pracuji v češtině, angličtině a ukrajinštině.',
+    role: 'Kariérní konzultantka a HR specialistka.',
+    lead: 'Optimalizace životopisu a profilu na LinkedInu, příprava na pohovory. Z chaosu při hledání práce dělám jasnou strategii.',
     storyHeading: 'Můj *příběh*',
-    // TODO: four paragraphs – education, HR or recruiting experience, languages,
-    // why Diana works with job seekers
-    story: [],
+    // TODO: education and work experience, from Diana's LinkedIn profile
+    story: [
+      'Jsem kariérní konzultantka a HR specialistka. Pomáhám lidem najít další práci bez vyčerpání z dlouhého hledání.',
+      'Než jsem začala pracovat pod vlastním jménem, spoluzaložila jsem projekt kariérního poradenství. Za klienty jsme přebírali nejnáročnější část hledání práce: průzkum trhu, kontrolu životopisu a první kontakt s náboráři.',
+      'Tento přístup mi zůstal. Rozdíl je v tom, že teď spolupracujete přímo se mnou. Já se postarám o hledání a vy se můžete soustředit na pohovory a vlastní rozvoj.',
+    ],
+    helpHeading: 'S čím *pomáhám*',
+    help: [
+      ['Hledání práce převezmu já', 'Hledám pozice, odesílám žádosti a zajišťuji první kontakt s HR. Vy šetříte čas, energii i nervy.'],
+      ['Silnější profil', 'Upravím váš životopis, motivační dopis a profil na LinkedInu pro ATS filtry i pro náboráře, který je čte.'],
+      ['Pozice, které sedí', 'Vybírám volné pozice podle vašich dovedností a podle toho, co trh práce právě potřebuje.'],
+      ['Příprava na pohovor', 'Na výběrové řízení se připravíme společně, včetně cvičných pohovorů a jasné zpětné vazby.'],
+      ['Doporučení pro další rozvoj', 'Poradím, co rozvíjet, na základě skutečných reakcí z HR.'],
+      ['Znalost trhu', 'Sleduji trendy v HR a změny na trhu práce.'],
+    ],
     principlesHeading: 'Moje *zásady*',
     principles: [
       'Nejdřív prostuduji trh, až potom váš životopis.',
@@ -169,7 +180,7 @@ export default {
     factsHeading: 'Fakta',
     facts: [
       ['Jméno', site.fullName],
-      ['Profese', 'Konzultantka pro hledání práce'],
+      ['Profese', 'Kariérní konzultantka a HR specialistka'],
       ['IČO', site.ico],
       ['Adresa', site.address],
       ['Jazyky', 'Čeština, angličtina, ukrajinština'],
